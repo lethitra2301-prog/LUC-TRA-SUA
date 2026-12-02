@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lục Trà Sữa | Trà ngon mỗi ngày</title>
+
+    <meta name="description"
+        content="Lục Trà Sữa - Trà ngon, topping hấp dẫn, đặt hàng trực tuyến.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            🌸 LỤC TRÀ SỮA
+        </div>
+
+        <nav>
+            <a href="#home">Trang chủ</a>
+            <a href="#menu">Thực đơn</a>
+            <a href="#about">Giới thiệu</a>
+            <a href="#contact">Liên hệ</a>
+        </nav>
+
+        <button onclick="showCart()">
+            🛒 Giỏ hàng
+            <span id="cart-count">0</span>
+        </button>
+    </header>
+
+    <!-- TRANG CHỦ -->
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="subtitle">WELCOME TO LỤC TRÀ SỮA</p>
+
+                <h1>
+                    Ngọt ngào trong từng
+                    <span>khoảnh khắc</span>
+                </h1>
+
+                <p>
+                    Hương vị trà thơm ngon,
+                    topping hấp dẫn và những phút giây thư giãn.
+                </p>
+
+                <a href="#menu" class="btn">
+                    Khám phá thực đơn
+                </a>
+            </div>
+        </section>
+
+        <!-- THỰC ĐƠN -->
+        <section id="menu" class="menu">
+            <p class="subtitle">OUR MENU</p>
+            <h2>Thực đơn nổi bật</h2>
+
+            <div id="product-list">
+                <!-- Sản phẩm sẽ được thêm bằng app.js -->
+            </div>
+        </section>
+
+        <!-- GIỎ HÀNG -->
+        <section id="cart-section" class="cart">
+            <h2>Giỏ hàng của bạn 🛒</h2>
+
+            <div id="cart-items">
+                Chưa có sản phẩm nào.
+            </div>
+
+            <p class="total">
+                Tổng tiền:
+                <strong id="cart-total">0đ</strong>
+            </p>
+
+            <button onclick="openCheckout()">
+                Đặt hàng ngay
+            </button>
+        </section>
+
+        <!-- GIỚI THIỆU -->
+        <section id="about" class="about">
+            <p class="subtitle">ABOUT US</p>
+            <h2>Về Lục Trà Sữa</h2>
+
+            <p>
+                Lục Trà Sữa mang đến những thức uống thơm ngon,
+                chất lượng và trải nghiệm đặt hàng tiện lợi.
+                Chúng tôi luôn mong muốn mang đến niềm vui
+                trong từng ly trà sữa.
+            </p>
+        </section>
+
+        <!-- LIÊN HỆ -->
+        <section id="contact" class="contact">
+            <h2>Liên hệ với chúng tôi</h2>
+
+            <p>Điện thoại: 0846344189</p>
+
+            <p>
+                Hình thức phục vụ:
+                Giao hàng tận nơi và nhận tại quán.
+            </p>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>🌸 LỤC TRÀ SỮA</h2>
+
+        <p>Trà ngon mỗi ngày – Niềm vui mỗi khoảnh khắc.</p>
+
+        <p>© 2026 Lục Trà Sữa. All rights reserved.</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
